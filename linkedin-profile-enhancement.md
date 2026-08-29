@@ -1,88 +1,79 @@
 # LinkedIn Profile Enhancement — Tom Houpt
 
-Source profile: https://www.linkedin.com/in/tomhoupt
-Drafted from a direct interview about current scope of role (partner SE + net-new customer SE + customer solutions architect, global coverage). Not scraped from LinkedIn — `linkedin.com` is behind auth and blocked to this session's network egress, so this is written fresh from what you described and needs your review before it goes live.
+Rewritten against your actual current profile (headline, About, Experience, Recommendations, Volunteering) plus what you described about the net-new customer / customer solutions architect side of the role, which isn't reflected anywhere in the profile yet. Matches your existing voice — short lines, arrows/checks, first person, specific proof points — rather than generic corporate copy.
+
+**The one gap that matters most:** everything currently on your profile is partner/channel-side. The net-new customer acquisition + customer solutions architect work you described — discovery through close, then staying on to drive adoption and value realization — doesn't exist anywhere in the current headline, About, or Experience. That's the main thing this adds.
 
 ---
 
 ## 1. Headline (220 char limit)
 
-Pick one, or mix pieces. All fit the limit.
+Current:
+> Channel & Alliances Solutions Engineer | GSI, MSSP, MDR, IR, VAR | Trusted by Execs | Successful Public Speaker | New England Sports Fan
 
-**Option A — role-forward:**
-> Global Sales Engineer & Customer Solutions Architect | Net-New Acquisition + Partner Enablement | Speaking to 250+ live / 200+ online
+**Option A (recommended):**
+> Customer Solutions Architect & Sales Engineer | Net-New Customers + Global Partners (GSI, MSSP, MDR, IR, VAR) | Trusted by Execs | Speaker (250 Live / 200 Online)
 
-**Option B — value-forward (recommended):**
-> I help partners become trusted technical advisors (not another EDR vendor) and help customers actually realize the value of what they bought | Global SE & Solutions Architect
+**Option B — shorter:**
+> Global Sales Engineer & Customer Solutions Architect | Net-New + Partner (GSI, MSSP, MDR) | Trusted by Execs | Public Speaker
 
-**Option C — short and scannable:**
-> Global Sales Engineer & Customer Solutions Architect | Partner + Net-New | Vulnerability Mgmt & AppSec | Public Speaker (250 live / 200 online)
+**Option C — keep the personality:**
+> Customer Solutions Architect & Sales Engineer | Net-New + GSI/MSSP/MDR Partners, Global | Trusted by Execs | Public Speaker | New England Sports Fan
 
-Why B: headlines are searched and skimmed, but LinkedIn increasingly rewards ones that read like a person, not a title stack. It also front-loads the thing that differentiates you — advisor over tool-pusher — which is your actual pitch to partners and a strong first impression for customers too.
+Note: your current title on the card ("Channel & Alliances *Solutions* Engineer") doesn't match your Experience entry title ("Channel & Alliances *Sales* Engineer") — worth reconciling whichever way you update it.
 
 ---
 
-## 2. About / Summary (2,600 char limit)
+## 2. About (2,600 char limit)
 
-> I sit at an unusual intersection: I'm the sales engineer who opens net-new customer relationships, and I'm the solutions architect who's still there months and years later making sure the tool actually gets used. That combination changes how I sell — I can't oversell, because I'm the one who has to deliver on it afterward. So my job on the customer side isn't "get to signature," it's discovery → demonstration → proof of value → close → and then ongoing value realization, where I work directly with customers to fully adopt the platform they bought. Honesty up front is what makes the relationship work for years, not just at renewal.
+Current About is strong but 100% partner-side — no mention of net-new customer work, and the speaker stat is stale (says "150+ stakeholders," you're now at 250 live / 200 online per session). Rewrite below keeps your structure and adds the missing half:
+
+> I don't just close deals. I build things that last.
 >
-> On the partner side, I work with net-new partners — including some of the largest GSIs in the world — to help them build out vulnerability management and application security management practices, and to fold application security into SOC-as-a-Service and MDR offerings they already run. The goal is always the same: give them a way to be a trusted technical advisor to their customer base, instead of showing up with yet another endpoint detection and response tool. That work includes running in-person technical workshops with partner teams, not just decks and calls.
+> Because I've been on both sides of the relationship — the sales engineer who opens it, and the solutions architect who's still there years later making sure it actually works.
 >
-> My coverage is global, and a big part of the role is public speaking — regularly presenting to audiences of 250+ live and 200+ online at once, translating technical material into something a mixed room of technical and business stakeholders can act on.
+> With 8+ years in cybersecurity, I run two motions in parallel, globally: net-new customer acquisition, and partner sales engineering with some of the largest GSIs in the world.
 >
-> Internally, I lead training for our entire go-to-market team and build the technical and sales enablement content that lives on our partner portal. I've also done deep research into mythology and mythos-based narrative models, which I hand off to our marketing team as raw material for messaging and brand storytelling.
+> On the customer side, I own the full cycle — discovery, demonstration, proof of value, close. But the deal isn't the finish line. I stay on afterward as customer solutions architect, working with customers to fully adopt the platform they bought. That changes how I sell: I can't overpromise, because I'm the one who delivers on it. Value realization, not just a value pitch.
 >
-> Open to conversations about sales engineering, partner enablement, vulnerability management, application security, and go-to-market strategy.
+> On the partner side, I work with net-new partners — including some of the largest GSIs in the world — to help them stop showing up with yet another endpoint detection and response tool and start showing up as the trusted technical advisor their customer base actually needs. That's meant building out vulnerability management and application security management practices, and folding AppSec into SOC-as-a-Service and MDR offerings partners already run — backed by in-person workshops, not just decks.
+>
+> Global in scope. I present regularly to audiences of 250+ live and 200+ online, translating technical material for mixed technical/executive rooms across NAM, LATAM, EMEA, and APAC. After one session, a CTO told me: "Every other presentation feels like a sales pitch. You actually brought value and thought leadership." That's the bar, every time.
+>
+> I also lead training for our entire go-to-market team, built the technical and sales enablement curriculum on our partner portal, and — most recently — have gone deep on mythology and mythos-class narrative models, handing that research to marketing as raw material for brand messaging.
+>
+> What makes me different?
+> ➡️ I don't hand off after the sale — I stay and make sure it works
+> ➡️ I sell the same way I deliver: honestly
+> ➡️ I make partners advisors, not just resellers
 
-(~1,850 characters — room to add specifics like company name, product name, or a metric or two once you fill those in.)
-
----
-
-## 3. Experience section — current role bullets
-
-Use under your current title. Suggested title if you're updating it:
-**"Customer Solutions Architect & Sales Engineer — Net-New & Partner, Global"** (adjust to match your actual internal title/level).
-
-- Own the full net-new customer sales engineering cycle globally — discovery, technical demonstration, proof of value, and close — then continue as customer solutions architect post-sale, driving full adoption and value realization rather than handing off to a separate team.
-- Serve as partner sales engineer to net-new partners, including several of the world's largest GSIs, building out vulnerability management and application security management service lines and integrating application security into existing SOC-as-a-Service and MDR offerings.
-- Design and deliver in-person technical workshops for partner teams to build the skills needed to act as trusted technical advisors to their customer base — shifting the conversation away from point-tool sales.
-- Present regularly to audiences of 250+ live and 200+ online, translating technical and security concepts for mixed technical/business audiences across global markets.
-- Lead training for the entire go-to-market organization and build the technical and sales enablement curriculum published on the partner portal.
-- Conduct original research on mythology and mythos-based narrative frameworks, delivered to marketing as source material for brand and campaign messaging.
+(~1,950 characters — room to spare under the 2,600 limit.)
 
 ---
 
-## 4. Skills to add / reorder to top
+## 3. Experience — Contrast Security entry
 
-Pin these near the top of the Skills section (LinkedIn lets you feature up to 3 "top skills" plus a longer list — endorsements matter more for the pinned ones):
+Your current entry (ADR positioning, portal overhaul, conference list, CTO quote) is specific and good — keep all of it. Add these, either as new bullets in the same entry or, if net-new customer work is a formally distinct part of the role, as a second concurrent Contrast Security entry (LinkedIn supports overlapping titles at one company — you'd list them the way your About implies Carbon Black had "Channel Account Manager" and "Partner Solutions Engineer" as two hats):
 
-- Sales Engineering
-- Solutions Architecture
-- Partner / Channel Enablement
-- Value Realization / Customer Success
-- Vulnerability Management
-- Application Security
-- Public Speaking
-- Global Account Management
-- MDR / SOC-as-a-Service
-- Technical Training & Curriculum Design
-- Go-to-Market Strategy
+**New bullets to add:**
+- Own the full net-new customer sales engineering cycle globally — discovery, demonstration, proof of value, close — then continue as customer solutions architect post-sale, driving full platform adoption rather than handing off to a separate team.
+- Approach every deal with a value-realization mindset: because the relationship continues for months or years after signature, I'm transparent about what the platform can and can't do — then deliver on it personally.
+
+**Also fix in the existing text:**
+- Replace "audience of 150+ attendees" with "audiences of 250+ live and 200+ online" to match current numbers.
+- Consider adding a line crediting the mythos/mythos-class research handed to marketing, since it's already visible in your recent Activity but not in Experience.
 
 ---
 
-## 5. Featured section (suggested)
+## 4. What's already working — don't touch
 
-LinkedIn's Featured section is high-visibility real estate that most profiles waste. Given your public speaking volume, prioritize:
-
-1. A clip or slide deck from one of the 250-person live sessions (even 60–90 seconds of you presenting is strong social proof).
-2. A one-pager or case study describing the partner-enablement workshop model (what a GSI gets out of it).
-3. Any external mention of the mythos/brand-messaging research, if marketing published anything using it.
+- The CTO quote and conference list (HoustonSecCon, FutureCon, Charlotte CyberSecurity Summit) — concrete, credible, keep as-is.
+- Both featured Recommendations (Jake Milstein, John Stefani) — they independently corroborate the "translates complex technical solutions into clear, customer-friendly insights" and "brought value and thought leadership, not a sales pitch" narrative. Consider pinning one of these two to the top of your Recommendations if LinkedIn allows reordering — Milstein's is the stronger one for a partner/exec audience.
+- Volunteering (firefighter/EMT) — strong character signal, well-written, no changes needed.
 
 ---
 
-## 6. Open items for you before publishing
+## 5. Still open (only if you want to go further)
 
-- Confirm exact current job title as it should appear (I used a placeholder above).
-- Confirm company name / product name to weave into the About section for searchability.
-- Any metrics you can attach (partner count, GSI names you're allowed to reference publicly, deal size, adoption %, number of workshops run) will strengthen this further — currently it's qualitative only since none were given.
-- Decide whether "largest GSIs in the world" should name specific firms (only if you have clearance to reference them publicly) or stay generic as written.
+- Full Carbon Black Experience entry (Channel Account Manager / Partner Solutions Engineer) wasn't shown — if you add it, the net-new/CSA framing above should extend back through your history, not just the current role.
+- Skills section: current top skills are Cybersecurity, Public Speaking, Leadership, Sales, XDR. Worth adding Solutions Architecture, Value Realization, Vulnerability Management, Application Security, Partner Enablement if any of the 19 licenses/certs support them.
